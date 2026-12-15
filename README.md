@@ -20,6 +20,7 @@ Focus Areas:
 * Interactive dashboard reporting
 
 [View Interactive Dashboard](https://public.tableau.com/app/profile/diana.zhur4998/viz/MarketingPerformance_17959735018570/MarketingPerformanceDashboard)
+![Marketing Performance Dashboard](images/Marketing%20Performance%20Dashboard.png)
 
 2. Gaming Analytics Dashboard
 
@@ -33,7 +34,7 @@ Focus Areas:
 * Interactive visualizations
 
 [View Interactive Dashboard](https://public.tableau.com/app/profile/diana.zhur4998/viz/GamingAnalytics_17953617505510/Dashboard1)
-
+![Gaming Analytics Dashboard](images/Gaming%20Analytics.png)
 3. SaaS Revenue Performance Dashboard
 
 Objective: Analyse SaaS business performance and revenue-related metrics.
@@ -46,7 +47,7 @@ Focus Areas:
 * Interactive reporting
 
 [View Interactive Dashboard](https://public.tableau.com/app/profile/diana.zhur4998/viz/SaaSRevenueAnalyticsDashboard_17948607366360/Dashboard3)
-
+![SaaS Revenue Performance Dashboard](images/SAAS%20Performance.png)
 Tools & Technologies
 
 * Tableau
