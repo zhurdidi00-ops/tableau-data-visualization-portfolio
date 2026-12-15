@@ -20,6 +20,7 @@ Focus Areas:
 * Interactive dashboard reporting
 
 [View Interactive Dashboard](https://public.tableau.com/app/profile/diana.zhur4998/viz/MarketingPerformance_17959735018570/MarketingPerformanceDashboard)
+
 2. Gaming Analytics Dashboard
 
 Objective: Explore gaming-related data and identify trends and performance patterns.
